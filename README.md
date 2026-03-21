@@ -1,2 +1,3 @@
-# lite-testing-framework-aktz
+# Lite Testing Framework Aktz
+
 A repository to test GitHub automation for issue management.
